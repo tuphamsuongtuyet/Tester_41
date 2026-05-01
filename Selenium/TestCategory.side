@@ -1,0 +1,1003 @@
+{
+  "id": "59c093e8-20e3-492d-b484-91db16fd8461",
+  "version": "3.0",
+  "name": "New Project",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "9d92b9dd-c871-471b-a1e8-2720030b2d43",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "01a84469-a057-498b-81fd-2c7238c5e24a"
+      ],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "01a84469-a057-498b-81fd-2c7238c5e24a",
+      "name": "TC_01",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "8a3ef10d-807e-44e1-9d94-be17f4da123d"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "id": "6f1404c6-9a7d-4cfa-ab49-f8da026a4c82",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "id": "398b5213-9cb3-450b-bd93-ee1d623790fa",
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": ""
+        },
+        {
+          "command": "type",
+          "target": "id=create-form_name",
+          "value": "Sách giáo khoa",
+          "id": "c8a30d35-c606-4ec4-9cdb-1e402926005b",
+          "fallbackTargets": [
+            [
+              "id=create-form_name",
+              "id"
+            ],
+            [
+              "css=#create-form_name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='create-form_name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn-primary",
+          "value": "",
+          "id": "1c82c977-8e64-4541-9b92-e2c4bb30d16c",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn-primary",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div[3]/div/div/div/div/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Save')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b8a13860-4f8e-42ea-a63b-3147b12d9b4b",
+      "name": "TC_02",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "548c8e40-f027-426e-b1b1-27d010d24c5c"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "f35702c9-94ac-459d-8579-6c1ba6fb0185"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "2ef56cee-4ae4-4225-9d28-802f7eabc767"
+        },
+        {
+          "command": "type",
+          "target": "id=create-form_name",
+          "value": "Điện tử",
+          "fallbackTargets": [
+            [
+              "id=create-form_name",
+              "id"
+            ],
+            [
+              "css=#create-form_name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='create-form_name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "38d6553f-37d4-4742-851b-0dd5a996b0f0"
+        },
+        {
+          "command": "type",
+          "target": "id=create-form_description",
+          "value": "Các sản phẩm điện tử, linh kiện",
+          "id": "d221696e-77b1-47c0-bca0-229b5a665327",
+          "fallbackTargets": [
+            [
+              "id=create-form_description",
+              "id"
+            ],
+            [
+              "css=#create-form_description",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='create-form_description'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn-primary",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn-primary",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div[3]/div/div/div/div/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Save')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "de146e2d-b2f4-4b48-80b3-c60648b18dae"
+        }
+      ]
+    },
+    {
+      "id": "8f521add-9293-481c-b28a-dd6028d915d0",
+      "name": "TC_03",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "b4551c08-553d-4119-960c-896ffe57f1b4"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "ff82c4c1-9bef-43fc-a0a3-a78e72ed1daf"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "ac70913d-fe7e-48a2-a659-4a8af541c79b"
+        },
+        {
+          "command": "type",
+          "target": "id=create-form_name",
+          "value": "Sách giáo khoa",
+          "fallbackTargets": [
+            [
+              "id=create-form_name",
+              "id"
+            ],
+            [
+              "css=#create-form_name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='create-form_name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "eb987648-da09-4f94-923b-8af222be0087"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn-primary",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn-primary",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div[3]/div/div/div/div/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Save')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "0e605f8b-f6a2-4cc2-923a-b9b9671673be"
+        }
+      ]
+    },
+    {
+      "id": "beaaea92-133d-481f-9a0b-23d5e0ee0db0",
+      "name": "TC_04",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "b2555997-f463-40da-bad4-8a5d5939bd7c"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "16a396da-fe06-4656-acba-fb5c724856b4"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "296f6184-754e-4348-8b9e-f70e537414c5"
+        },
+        {
+          "command": "type",
+          "target": "id=create-form_name",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "id=create-form_name",
+              "id"
+            ],
+            [
+              "css=#create-form_name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='create-form_name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "f9f66163-1fc4-4166-81b8-2de76f078753"
+        },
+        {
+          "command": "type",
+          "target": "id=create-form_description",
+          "value": "mô tả",
+          "id": "63568539-d316-48d9-95ed-a2bc0f937584",
+          "fallbackTargets": [
+            [
+              "id=create-form_description",
+              "id"
+            ],
+            [
+              "css=#create-form_description",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='create-form_description'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn-primary",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn-primary",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div[3]/div/div/div/div/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Save')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "d7785e98-94dc-4608-bc4d-de4dae7cdc17"
+        }
+      ]
+    },
+    {
+      "id": "3ed7e376-33ac-4c7a-96bf-9212a966206b",
+      "name": "TC_05",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "f68d5e4c-9ecc-4e21-a7b4-9884286733fa"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "0b4d8858-6c70-4172-9c85-d6a16a8923df"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "b0462fcc-d65b-473c-8a41-4f44bfa80e10"
+        },
+        {
+          "command": "type",
+          "target": "id=create-form_name",
+          "value": "Thể thao & Giải trí",
+          "fallbackTargets": [
+            [
+              "id=create-form_name",
+              "id"
+            ],
+            [
+              "css=#create-form_name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='create-form_name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "eb89093c-cb8a-4c79-b980-14e3dacd63ae"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn-primary",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn-primary",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div[3]/div/div/div/div/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Save')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "e51bbd8c-709c-4d3f-b93c-19d1ad7e5e66"
+        }
+      ]
+    },
+    {
+      "id": "2efc1901-a769-4b25-9ca2-811a9adaaeac",
+      "name": "TC_06",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "5a8c0450-4a20-4715-8db2-28ebb2b634e0"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "27a79061-df22-444c-b91b-abd9b340102c"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "6f21f2a1-891e-4e0c-b69f-6c205e8d1bc4"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn-primary",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn-primary",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div[3]/div/div/div/div/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Save')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "0ac26b19-9859-4d88-a040-f559a8653ad7"
+        }
+      ]
+    },
+    {
+      "id": "27d6a814-550b-4dd6-8ba2-d71267c90c72",
+      "name": "TC_07",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "a22b71e9-905a-45c6-af67-e67725368926"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "9ac30328-5661-482f-8e65-2946bad1fcd6"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "5f9d757a-1902-4e4e-a02f-837f6123f3fc"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-table-row:nth-child(2) .ant-space-item:nth-child(1) > .ant-btn",
+          "value": "",
+          "id": "63a099ce-9a11-40a2-bbb8-8af058f7da07",
+          "fallbackTargets": [
+            [
+              "css=.ant-table-row:nth-child(2) .ant-space-item:nth-child(1) > .ant-btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='button'])[12]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='layout-wrapper']/div[2]/div/div/div/div[2]/div/div[2]/div/div/div/div/div/table/tbody/tr[2]/td[4]/div/div/button)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=update-form_name",
+          "value": "_1",
+          "id": "06242fc9-a487-4c1e-b8a2-28939395c69d",
+          "fallbackTargets": [
+            [
+              "id=update-form_name",
+              "id"
+            ],
+            [
+              "css=#update-form_name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='update-form_name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='update-form']/div/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=update-form_description",
+          "value": ", phần cứng",
+          "id": "3b834286-be0e-460a-97d0-448b7700718b",
+          "fallbackTargets": [
+            [
+              "id=update-form_description",
+              "id"
+            ],
+            [
+              "css=#update-form_description",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='update-form_description'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='update-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn:nth-child(2) > span",
+          "value": "",
+          "id": "36ec074d-3ecb-411e-8d5e-b316f411b92b",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn:nth-child(2) > span",
+              "css:finder"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b8c8f23-97c9-4b93-af33-6d2ff3ce30de",
+      "name": "TC_08",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "ee18f23f-8294-45d2-a00c-df5e578bc56a"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "9bfdfccd-3323-48c0-bad9-078e6dfd05f6"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "486b9277-a483-498d-9ba4-384890fd3130"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-table-row:nth-child(2) .ant-space-item:nth-child(1) > .ant-btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-table-row:nth-child(2) .ant-space-item:nth-child(1) > .ant-btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='button'])[12]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='layout-wrapper']/div[2]/div/div/div/div[2]/div/div[2]/div/div/div/div/div/table/tbody/tr[2]/td[4]/div/div/button)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "2c27d05c-c401-4db8-859b-1ae2a9265c61"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=update-form_name",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "id": "1fc8d819-178c-42c0-8ac8-c81212b4a271",
+          "fallbackTargets": [
+            [
+              "id=update-form_name",
+              "id"
+            ],
+            [
+              "css=#update-form_name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='update-form_name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='update-form']/div/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=update-form_name",
+          "value": "Điện tử",
+          "fallbackTargets": [
+            [
+              "id=update-form_name",
+              "id"
+            ],
+            [
+              "css=#update-form_name",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='update-form_name'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='update-form']/div/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "9451d69e-9f53-4bdb-9854-188fe3d867ba"
+        },
+        {
+          "command": "type",
+          "target": "id=update-form_description",
+          "value": ", phần cứng",
+          "fallbackTargets": [
+            [
+              "id=update-form_description",
+              "id"
+            ],
+            [
+              "css=#update-form_description",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='update-form_description'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='update-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "2be9c6b9-7135-431e-a4cf-b7f00d688834"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn:nth-child(2) > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn:nth-child(2) > span",
+              "css:finder"
+            ]
+          ],
+          "id": "83281dfd-de12-4d7d-b974-f15d6de0d091"
+        }
+      ]
+    },
+    {
+      "id": "d90bf913-f36d-4f3a-92c7-7edd612d344f",
+      "name": "TC_09",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "78166bbe-0c49-4e91-bf8d-1ec3dbfbb063"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "7b194f45-26b3-42ba-bb02-cea3ead35beb"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "3192c421-f2b1-4f51-9667-2af1a0462696"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-table-row:nth-child(1) .ant-space-item:nth-child(2) > .ant-btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-table-row:nth-child(1) .ant-space-item:nth-child(2) > .ant-btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='button'])[11]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='layout-wrapper']/div[2]/div/div/div/div[2]/div/div[2]/div/div/div/div/div/table/tbody/tr/td[4]/div/div[2]/button)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "b6e98852-38f7-4fef-98af-8dc1f4cb89ae"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn:nth-child(2)",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn:nth-child(2)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id=':r3:']/div/div/div[2]/button[2])[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Confirm')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "5d76f222-2390-4906-9a8e-ba9337948aab"
+        }
+      ]
+    },
+    {
+      "id": "f1723361-8ef0-4a39-927f-51c109a3ce8b",
+      "name": "TC_10",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/login",
+          "value": "",
+          "id": "8557aea8-36c9-4a12-9e95-2c628c202daa"
+        },
+        {
+          "command": "click",
+          "target": "css=.btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='submit' and text()='Log In'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='root']/div[2]/div/div/div/div/div[2]/div[2]/form/div[4]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Log In')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "e03f42d6-1fa9-43f9-aad4-c18cfdf9283b"
+        },
+        {
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/categories",
+          "value": "",
+          "id": "2b3aa233-abb1-4f1e-8b6a-6d5ffae58f69"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-table-row:nth-child(1) .ant-space-item:nth-child(2) > .ant-btn",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-table-row:nth-child(1) .ant-space-item:nth-child(2) > .ant-btn",
+              "css:finder"
+            ],
+            [
+              "xpath=(//button[@type='button'])[11]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//div[@id='layout-wrapper']/div[2]/div/div/div/div[2]/div/div[2]/div/div/div/div/div/table/tbody/tr/td[4]/div/div[2]/button)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "ea792f5a-b903-4394-92d2-bf88222d34ab"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn-sm:nth-child(1)",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn-sm:nth-child(1)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id=':r3:']/div/div/div[2]/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'No')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "8c472998-b037-466f-8519-019eb010d653"
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}

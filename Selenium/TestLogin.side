@@ -1,0 +1,1087 @@
+{
+  "id": "b6c0a476-458d-4e00-9e29-b38bcaf246f4",
+  "version": "3.0",
+  "name": "New Project",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "3eaddfdb-1626-4268-8365-6f48cbc3c0ae",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "1380cc9c-4ec3-4da8-b96f-409f6584f138"
+      ],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "1380cc9c-4ec3-4da8-b96f-409f6584f138",
+      "name": "TC_01",
+      "commands": [
+        {
+          "id": "b8cd60fe-e886-4503-8500-cb660600e98b",
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": ""
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "admin",
+          "id": "f8bcdd04-ec60-4bf8-8852-3f99f54a59a7",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "Tester@123",
+          "id": "a13935f1-f29d-47ad-b32c-c448247c2ac3",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "id": "f4442f2e-d1d7-430e-83b6-91276b9e38a8",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "id": "bcf82576-ec46-4ffc-bcdf-a9234dc447c2",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18fb6f66-e109-4dda-9cfe-2eec12605920",
+      "name": "TC_02",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "6f4dde46-c1e6-4f0e-b6ce-5c47ee337b66"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "Tester@123",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "b50e0d39-2675-41f8-a33a-f602328e3b1e"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "f7a2a0ae-a0f3-4a88-9b8d-e370e977c936"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "01ff26a9-0531-464e-bc18-a0f9c4bdffa7"
+        }
+      ]
+    },
+    {
+      "id": "b6571ef9-aa15-4cc5-b73b-9c7295c600a8",
+      "name": "TC_03",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "1772d44d-0847-4da5-968d-3a61cc207022"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "admin",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "9ca8f0f0-452f-4c2c-b4fa-3f20a8746e86"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "c7b15c45-f85f-4cff-8d1f-5710b125beed"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "6ed83038-efd9-409c-8ec5-f0322ea850da"
+        }
+      ]
+    },
+    {
+      "id": "a4815099-a89d-4ed8-b385-22f89f466342",
+      "name": "TC_04",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "88c1221e-567d-4482-a2c2-f8ec455e4899"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "0475699a-a332-4328-9780-d336ae4e739f"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "282d0a11-e729-467e-81b1-a21a65599008"
+        }
+      ]
+    },
+    {
+      "id": "135d06c1-131e-4d7b-a4eb-8bf366cd99aa",
+      "name": "TC_05",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "921aaba3-1ae2-4d2f-a435-e0f45e8e1248"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "a",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "fd74ce0d-a9d5-4ce8-b538-a54a446f59a8"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "Tester@123",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "0f1edd17-8783-4660-8165-a5d81303a304"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "17197a51-eaa6-476d-916a-84ae0e573af5"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "49834e9a-a383-4827-ac56-ed6fe09c735f"
+        }
+      ]
+    },
+    {
+      "id": "31ae1a2d-e090-456c-b03a-75a222284b27",
+      "name": "TC_06",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "65bddb8a-e3dd-4402-a2b0-ad12312002d5"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "alexandermorrisondeveloper2026",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "879f05d0-5b93-4af4-98dd-2624f6614175"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "Tester@123",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "c5b21d25-d429-4e9d-a24f-97079744107d"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "6acb76a0-4719-4305-a92f-ca53cb637edf"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "55480727-a073-4ed9-b689-42e83c024a9a"
+        }
+      ]
+    },
+    {
+      "id": "af3102e9-4f36-42d3-a911-1d91a4ef346c",
+      "name": "TC_07",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "954bae65-503d-4495-a85e-bf0e85716798"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "user123",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "0f24c14b-5eef-474d-b903-2cc6a483d2f5"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "Tester@123",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "4b5a30c1-6016-4c2c-9ab0-b243cbbc66c5"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "45f7709f-299f-4fc9-b63a-66989351ae86"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "aa93f52f-54a8-417a-8d05-fab6064db7e7"
+        }
+      ]
+    },
+    {
+      "id": "10e19183-bb17-4e9a-8c3c-dba3a1f23bb6",
+      "name": "TC_08",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "0a1286d3-a566-42ac-a658-3a15ffe28a29"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "admin",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "0e473b2f-cf9f-4d5e-8fbc-76a800bfc041"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "abc12",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "3f9fe2f5-6631-41ea-bc01-3cf47c262c88"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "2548e7e0-f451-4b71-8c56-b5a91768a49c"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "52ef2fee-cec6-46cc-8a3e-f54183908257"
+        }
+      ]
+    },
+    {
+      "id": "5e24381a-c4eb-4c97-bb4f-c5c3d71527f7",
+      "name": "TC_09",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "6e52c9f7-8d7a-4f54-85c7-cb32ee608eb4"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "admin",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "baaf8435-d417-4c1a-a180-e361bb54ffab"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "Tester@123456",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "b5fe2e5f-f845-4c20-96f3-93ff371f2599"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "a4daccdc-5fe0-404f-9dd9-7446d767b4ac"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "2a8aa291-eea2-4650-b880-446755e0e511"
+        }
+      ]
+    },
+    {
+      "id": "fef18ca0-6e82-49d8-8042-1d3dd38506e2",
+      "name": "TC_10",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "c988aa70-46fd-4f51-ad73-2b6007934783"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "admin",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "6b89e0f0-fe50-43c9-be95-a0951540cd67"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "abc12",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "f3f8417b-7abd-4f78-8dc6-1a44d0d3b8d5"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "5195a9cb-b5dd-4e45-ae5b-9c78b6c2a658"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "c2ba2bb5-bd88-418e-81d8-b11b3021aef1"
+        }
+      ]
+    },
+    {
+      "id": "b6acd9ef-96ec-4279-a12c-82780187980f",
+      "name": "TC_11",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "372092d7-1292-4434-b080-9beda0733bf7"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "a",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "e0c885ad-6346-4185-bf00-5edad875d755"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "abc12",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "a41ecbb4-8813-4861-a25b-ce9c42d13939"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "13637b14-1a50-49ec-aacc-a5eef46c098c"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "8321166b-ceb3-4c2f-b7bf-20f6dd178cde"
+        }
+      ]
+    },
+    {
+      "id": "838747ab-3062-4e66-a210-82c6d48d8f94",
+      "name": "TC_12",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "id": "239f6d6a-4cbc-417f-adbb-b6ea3e6a94f4"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "admin",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "5bcca16d-2479-4bf4-b220-6bdc85b9b9d8"
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "wrongpass",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "058dc923-88c7-4f63-b09a-871dc4d46e15"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-checkbox",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-checkbox",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[3]/div/div/div/div/label/span)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "60198c7f-cdaa-4ae1-af70-d29e638691da"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "8c04ca0c-b3a4-4b39-9fb8-5d7475200cb8"
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}

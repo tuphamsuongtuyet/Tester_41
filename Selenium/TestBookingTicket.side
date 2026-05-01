@@ -1,0 +1,2362 @@
+{
+  "id": "600d8f89-2e09-432b-8388-440694e8d1ab",
+  "version": "3.0",
+  "name": "New Project",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "bd158582-7ed0-4064-bce2-6cb86058c287",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "b421d74f-d025-4a27-acd7-0de9ed936d23",
+      "name": "TC_01_TicketBooking_Business_nguoilon",
+      "commands": [
+        {
+          "id": "9aafcbd5-c9e6-4f9d-bcea-6792c7203d9f",
+          "command": "open",
+          "target": "https://aptech-tester.web.app/login",
+          "value": "",
+          "isBreakpoint": false
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_username",
+          "value": "admin",
+          "id": "ab5166f4-80c1-421e-bbfa-600715bd2e46",
+          "fallbackTargets": [
+            [
+              "id=login-form_username",
+              "id"
+            ],
+            [
+              "css=#login-form_username",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_username'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "isBreakpoint": false
+        },
+        {
+          "command": "type",
+          "target": "id=login-form_password",
+          "value": "Tester@123",
+          "id": "161fad2a-4b86-4a84-9d66-d4802a35a1ae",
+          "fallbackTargets": [
+            [
+              "id=login-form_password",
+              "id"
+            ],
+            [
+              "css=#login-form_password",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='login-form_password'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[2]/div/div[2]/div/div/span/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "isBreakpoint": false
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "id": "9b2cb7b3-3aa4-485e-92ca-2b530e0ff5fb",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='login-form']/div[4]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Đăng nhập')]",
+              "xpath:innerText"
+            ]
+          ],
+          "isBreakpoint": false
+        },
+        {
+          "command": "click",
+          "target": "css=[data-menu-id=\"rc-menu-uuid-/ticket-booking\"]",
+          "value": "",
+          "id": "4eab031f-ef32-4138-87ca-ab6e5440000a",
+          "fallbackTargets": [
+            [
+              "css=[data-menu-id=\"rc-menu-uuid-/ticket-booking\"]",
+              "css:data-attr"
+            ],
+            [
+              "css=.ant-menu-item-active",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='root']/div/div/aside/div/ul/li[4])[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//li[contains(.,'Ticket booking')]",
+              "xpath:innerText"
+            ]
+          ],
+          "isBreakpoint": false
+        },
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "id": "8368c265-14c0-4ab7-97a4-8764b7248cc3"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "id": "68ae7251-e59e-491f-824b-727319e768ba",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Nguyen Van A",
+          "id": "76fd916c-ca69-4d2c-87f0-6c140b013fd7",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "15b674ca-c7e8-495d-9ebb-aa43725a83d3"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Da Nang",
+          "id": "23a7a185-cb1f-459b-abb0-17ba877358b0",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "840a5429-28f4-4fc3-8a6a-77742fa4b993"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "123456789",
+          "id": "f4ab4f01-4328-4295-b6fc-8d4c8a8c70bc",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "235c67aa-807e-455e-8dd7-36e3f46386d8"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "2000",
+          "id": "967ef315-e664-4247-8bdb-246b2f00d697",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-radio-wrapper:nth-child(2) > .ant-radio",
+          "value": "",
+          "id": "5f884eb4-66a8-4149-aa60-9d0f811bed8c",
+          "fallbackTargets": [
+            [
+              "css=.ant-radio-wrapper:nth-child(2) > .ant-radio",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='ticket-booking-form_classType']/label[2]/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'BUSINESS (Thương gia)')]",
+              "xpath:innerText"
+            ]
+          ]
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "id": "2b9770de-38e9-4f32-b735-cbe9b7ae9d15",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ead664d-3f75-4d83-88c1-be56e21f3e21",
+      "name": "TC_02_TicketBooking_Economy_treem",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "id": "f0199143-1f96-4048-944b-0505b54ff9c6",
+          "isBreakpoint": false
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "200f1f73-f7c5-4b05-b8a4-32969af065e6"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Tran Thi B",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "ee81a778-c002-4a67-8886-bf6e12ae2253"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "3d98d731-c06b-47de-a061-c11b0f02de29"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Ha Noi",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "f2c7d889-3c26-4f38-8037-d9fd8d6be6fa"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "67bd2de5-4930-4731-9b92-529da286a100"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "987654321",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "d8178832-374e-42f7-b140-e736c2c8c7c7"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "652bb357-4f11-4e07-99e9-b5b997aee0b5"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "2022",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "a0857c6f-1e1f-4fe4-8acc-3abd120ef17c"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "0c8e30c5-450f-4d7c-90a0-dcb8c51af6fd"
+        }
+      ]
+    },
+    {
+      "id": "54ac281f-a4bd-43e8-a979-d18273d17cfb",
+      "name": "TC_04",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "id": "9c0de836-031b-4cbe-a041-b7b28d602bdb"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "b0970e3e-4d99-4dd3-ac83-c8523e817313"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Nguyen Van A",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "7923f264-5a6b-4722-ae39-31dacc46c438"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "f4311628-5d4e-439b-9844-fd5da84ad28b"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Da Nang",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "9ba00b82-7ea1-4770-9f57-3160b9f0671c"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "713063db-cc52-4f7d-bd7e-b5affc8e147c"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "123456789",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "5169a4e7-336e-453d-9fd0-84431be65d3c"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "b1204489-ed9a-4a09-9cd0-b8942c0ea1de"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "2019",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "2774613f-4a4a-4fff-ac50-d9fe44052b7c"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-radio-wrapper:nth-child(2) > .ant-radio",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-radio-wrapper:nth-child(2) > .ant-radio",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='ticket-booking-form_classType']/label[2]/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'BUSINESS (Thương gia)')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "89047c4e-3a24-43c5-89a9-ac19d7c803f4"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "b8588b41-45ce-4262-8384-101a45ae129d"
+        }
+      ]
+    },
+    {
+      "id": "69026661-f841-4583-9c48-b99aef9d74e2",
+      "name": "TC_05",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "id": "dada14fc-5297-4a59-94a8-9b4462339f95"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "d70f16cc-7e9a-425c-bb62-e1e422aa3e5f"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "faace276-7096-4459-9a68-e8f219052318"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Da Nang",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "fb478ea4-1b78-4a82-9924-bd99c68004ef"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "4349b41d-9764-4cae-8df0-d4dacd60ca9e"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "123456789",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "b2612f9e-2014-47d0-88e3-3bfb9f1f046e"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "6ea94f69-f6fe-4a25-970d-31c4551d463b"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "2000",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "6284c01b-0300-4487-a49b-4d0fea04e511"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-radio-wrapper:nth-child(2) > .ant-radio",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-radio-wrapper:nth-child(2) > .ant-radio",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='ticket-booking-form_classType']/label[2]/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'BUSINESS (Thương gia)')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "905da9bd-f80d-47e7-88ed-ad86913ab91b"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "d5f6c965-0740-4400-8dce-9717cfc9c068"
+        }
+      ]
+    },
+    {
+      "id": "cb9d903d-29fd-4372-9d87-a7634ffb652c",
+      "name": "TC_06",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "id": "104ca25d-be40-49bc-a1a6-17b8593115b8"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "7149dc64-d47c-4ea5-b002-ae1ec511aa79"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Nguyen Van A",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "8fb58d36-ba74-44b6-9a66-b94880718486"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "e347ecc2-6aed-416e-96a3-16bc01fc6fff"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "9ae6b6aa-802f-450e-be65-6f663657ed5f"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "123456789",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "073253a7-e7ac-4551-807f-4fbe86ba4bbf"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "cc303c76-35a0-4bdb-a5d2-d322999ec461"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "2000",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "47070322-a234-4af5-9e22-5f21311abb68"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-radio-wrapper:nth-child(2) > .ant-radio",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-radio-wrapper:nth-child(2) > .ant-radio",
+              "css:finder"
+            ],
+            [
+              "xpath=(//div[@id='ticket-booking-form_classType']/label[2]/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'BUSINESS (Thương gia)')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "de9a455a-b221-42a7-9362-be776df2dc77"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "f38c5575-21fb-4041-9e3b-56f9c4236a0d"
+        }
+      ]
+    },
+    {
+      "id": "85071b58-56d2-475b-8a5b-81bd42604281",
+      "name": "TC_07",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "isBreakpoint": false,
+          "id": "b78bf8ef-5934-46e7-9947-391e42bee1a1"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "2527d092-40c5-4ae5-9641-b14ab561e0dc"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Tran Thi B",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "90ec3d15-e830-41ab-aec2-0fd7695601e6"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "82caf8d0-0ddf-4746-89bc-882739c68370"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Ha Noi",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "e6756840-b865-4491-a0c4-0447a5d01a2a"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "f68ec164-760d-4492-b388-9031a86f0e9e"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "75ea96e7-ab89-4a1f-b25c-6b1a03b11ef9"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "2022",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "0a50f155-b1fd-4ad8-b205-302749ed408e"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn-primary:nth-child(1)",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn-primary:nth-child(1)",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//button[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "c73a9e96-6365-44c9-bb37-7fdf26c909c6"
+        }
+      ]
+    },
+    {
+      "id": "943f7183-7d5b-47d8-adf2-9d58181127fb",
+      "name": "TC_08",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "isBreakpoint": false,
+          "id": "915dc2af-7d1c-4e56-ab8d-56be05bc9a6c"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "a26af0c1-77ef-4ea6-a466-23f02e3e856b"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Tran Thi B",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "7b2f24e7-c20c-42de-9ead-18359b0206c6"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "85bce58f-bd60-4f4d-b1a9-f37c7b0442ea"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Ha Noi",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "3c33e3d9-8c7f-4a40-862b-77c2af62ce8f"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "879c61b3-ba1d-469e-84ec-408fb967acaa"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "987654321",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "df74dad9-f108-4b7e-b479-d6ca0e791ca5"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "cf012bd3-4eaf-4399-b6e5-4cd111609197"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "e57902ae-e1c3-4ce2-89a9-f44555dff4fc"
+        }
+      ]
+    },
+    {
+      "id": "a752d4c7-7aa2-4ce9-905f-93d9a3939898",
+      "name": "TC_09",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "isBreakpoint": false,
+          "id": "e2adbe5d-a438-43f8-a69c-050a7e38cdf8"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "715ba31d-9194-4b08-aa2d-5a0b500d72b1"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Tran Thi B",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "1edabb4b-4fa3-490d-904c-ba6aba07f338"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "ece50e62-c997-48c8-a781-e87d65ef0c09"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Ha Noi",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "da1f4c76-38d0-44f5-9ae3-9932dbaa905e"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "9612b29b-a34d-49be-baec-6612e922674c"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "987654321",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "f6995d80-d6ea-4968-b964-ae9e343d2b7a"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "191ab89c-f22f-4add-94c2-50b492a7283d"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "2022",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "083b61bf-649c-4d33-882e-374a139e0b57"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "d9999e11-5dc6-4a1f-b8d6-6426ae4e6626"
+        }
+      ]
+    },
+    {
+      "id": "8ec60b0e-24be-418b-8bcb-78c4df7585f2",
+      "name": "TC_10",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "isBreakpoint": false,
+          "id": "4486fecc-50c6-4980-be30-b4d48ccd5724"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "de6f2705-bc19-4234-9cb9-32e38b055c35"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Tran Thi B",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "ef10de26-b3f5-4aec-9e71-a8fbbf83e49d"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "715face6-f924-48d4-9924-89a29295273a"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Ha Noi",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "07be5108-09c8-4f7f-8f37-4d1ab32dc973"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "5ea4ee6f-cb31-4755-aa51-733a708dc795"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "987654321",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "663968a7-0cd9-4eba-9e0b-ebc48326353a"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "120cc433-3ad4-4ce4-9c8a-ffa9e4bbb8ff"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "aaa",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "8374bf3e-b3c1-4243-a6a1-edc04701c359"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "ac97bc0e-ad9e-4ff6-b2e2-71bb136f139d"
+        }
+      ]
+    },
+    {
+      "id": "5bbc95ee-a7db-4c76-ba05-cc40bc181c6d",
+      "name": "TC_11",
+      "commands": [
+        {
+          "command": "open",
+          "target": "https://aptech-tester.web.app/ticket-booking",
+          "value": "",
+          "isBreakpoint": false,
+          "id": "2c177722-b377-46f5-a7d2-1d9df2d296c6"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "a4e0d4cf-0f09-47ff-accf-bfb4870dc4d9"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_fullname",
+          "value": "Tran Thi B",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "09c4c51a-5643-4fb0-b477-81e48431bf59"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_address",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "7534bb58-5f08-4aed-907d-4482bae94e92"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_address",
+          "value": "Ha Noi",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_address",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_address",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_address'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[2]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "203eaf40-bbeb-43e2-9ea9-e0c61d3907ff"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "97cf2c65-e7c9-4656-bc7e-25aa547080f2"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_idnumber",
+          "value": "987654321",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_idnumber",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_idnumber",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_idnumber'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[3]/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "7480eea3-20ff-4fd0-a08a-d258b7836f78"
+        },
+        {
+          "command": "sendKeys",
+          "target": "id=ticket-booking-form_year",
+          "value": "${KEY_SHIFT}${KEY_HOME}${KEY_SHIFT}${KEY_DELETE}",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_fullname",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_fullname",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_fullname'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div/div/div[2]/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "e10164c2-2b39-49ce-84bb-4413718455ca"
+        },
+        {
+          "command": "type",
+          "target": "id=ticket-booking-form_year",
+          "value": "2030",
+          "fallbackTargets": [
+            [
+              "id=ticket-booking-form_year",
+              "id"
+            ],
+            [
+              "css=#ticket-booking-form_year",
+              "css:finder"
+            ],
+            [
+              "xpath=(//input[@id='ticket-booking-form_year'])[1]",
+              "xpath:attributes"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[4]/div/div[2]/div/div/div/div/input)[1]",
+              "xpath:idRelative"
+            ]
+          ],
+          "id": "ea877038-dfaa-4c2b-9012-569c0618fc5a"
+        },
+        {
+          "command": "click",
+          "target": "css=.ant-btn > span",
+          "value": "",
+          "fallbackTargets": [
+            [
+              "css=.ant-btn > span",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='ticket-booking-form']/div[6]/div/div/div/div/button/span)[1]",
+              "xpath:idRelative"
+            ],
+            [
+              "xpath=//span[contains(.,'Tính tiền / Xuất vé')]",
+              "xpath:innerText"
+            ]
+          ],
+          "id": "cf39d481-d886-4871-869e-a91347ec7b14"
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}

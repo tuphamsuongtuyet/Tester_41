@@ -1,0 +1,488 @@
+{
+  "info": {
+    "_postman_id": "367e0117-daaa-46f8-9568-39923e83b253",
+    "name": "OnlineShop - Batch41",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50119575",
+    "_collection_link": "https://go.postman.co/collection/50119575-367e0117-daaa-46f8-9568-39923e83b253?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "TC01 - Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"username\": \"tungnt@softech.vn\",\n    \"password\": \"123456789\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://server.softech.cloud/auth/login",
+              "protocol": "https",
+              "host": [
+                "server",
+                "softech",
+                "cloud"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Basic",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Categories",
+      "item": [
+        {
+          "name": "TC_01_getAllCategories",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://server.softech.cloud/online-shop/categories",
+              "protocol": "https",
+              "host": [
+                "server",
+                "softech",
+                "cloud"
+              ],
+              "path": [
+                "online-shop",
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC_02_CreateOneCategory",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "pm.test('Response time is less than 200ms', function () {\r",
+                  "  pm.expect(pm.response.responseTime).to.be.below(200);\r",
+                  "});\r",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ0dW5nbnRAc29mdGVjaC52biIsInN1YiI6MSwiYXBwbGljYXRpb24iOiJPbmxpbmUgU2hvcCAtIEFQSSIsInJvbGVzIjpbeyJpZCI6MSwibmFtZSI6IkFkbWluaXN0cmF0b3JzIiwiZGVzY3JpcHRpb24iOm51bGx9LHsiaWQiOjIsIm5hbWUiOiJNYW5hZ2VycyIsImRlc2NyaXB0aW9uIjpudWxsfV0sImlhdCI6MTc2NDg1MjQ5NywiZXhwIjoxNzk2NDEwMDk3fQ.wNdkJS-Wbyi6CcNsmonECQLvprD-yAm5AhKDhpsIG-I",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"{{$randomProductName}}\",\n    \"description\": \"Category description\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/online-shop/categories",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "online-shop",
+                "categories"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC_03_GetOnebyID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ0dW5nbnRAc29mdGVjaC52biIsInN1YiI6MSwiYXBwbGljYXRpb24iOiJPbmxpbmUgU2hvcCAtIEFQSSIsInJvbGVzIjpbeyJpZCI6MSwibmFtZSI6IkFkbWluaXN0cmF0b3JzIiwiZGVzY3JpcHRpb24iOm51bGx9LHsiaWQiOjIsIm5hbWUiOiJNYW5hZ2VycyIsImRlc2NyaXB0aW9uIjpudWxsfV0sImlhdCI6MTc2NDg1MjQ5NywiZXhwIjoxNzk2NDEwMDk3fQ.wNdkJS-Wbyi6CcNsmonECQLvprD-yAm5AhKDhpsIG-I",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://server.softech.cloud/online-shop/categories/3",
+              "protocol": "https",
+              "host": [
+                "server",
+                "softech",
+                "cloud"
+              ],
+              "path": [
+                "online-shop",
+                "categories",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC_04_ UpdateOneCategoryById",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "TC_05_DeleteOneCategorybyID",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ0dW5nbnRAc29mdGVjaC52biIsInN1YiI6MSwiYXBwbGljYXRpb24iOiJPbmxpbmUgU2hvcCAtIEFQSSIsInJvbGVzIjpbeyJpZCI6MSwibmFtZSI6IkFkbWluaXN0cmF0b3JzIiwiZGVzY3JpcHRpb24iOm51bGx9LHsiaWQiOjIsIm5hbWUiOiJNYW5hZ2VycyIsImRlc2NyaXB0aW9uIjpudWxsfV0sImlhdCI6MTc2NDg1MjQ5NywiZXhwIjoxNzk2NDEwMDk3fQ.wNdkJS-Wbyi6CcNsmonECQLvprD-yAm5AhKDhpsIG-I",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://server.softech.cloud/online-shop/categories/3",
+              "protocol": "https",
+              "host": [
+                "server",
+                "softech",
+                "cloud"
+              ],
+              "path": [
+                "online-shop",
+                "categories",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Product",
+      "item": [
+        {
+          "name": "TC_01_Get all products",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code is 200\", function () {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ0dW5nbnRAc29mdGVjaC52biIsInN1YiI6MSwiYXBwbGljYXRpb24iOiJPbmxpbmUgU2hvcCAtIEFQSSIsInJvbGVzIjpbeyJpZCI6MSwibmFtZSI6IkFkbWluaXN0cmF0b3JzIiwiZGVzY3JpcHRpb24iOm51bGx9LHsiaWQiOjIsIm5hbWUiOiJNYW5hZ2VycyIsImRlc2NyaXB0aW9uIjpudWxsfV0sImlhdCI6MTc2NDg1MjQ5NywiZXhwIjoxNzk2NDEwMDk3fQ.wNdkJS-Wbyi6CcNsmonECQLvprD-yAm5AhKDhpsIG-I",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "[\n  {\n    \"id\": 1,\n    \"firstName\": \"Tony\",\n    \"lastName\": \"Woo\",\n    \"phoneNumber\": \"0905123456\",\n    \"address\": \"24 Le Thanh Ton, Da Nang, VN\",\n    \"birthday\": \"1990-12-31\",\n    \"email\": \"example@domain.com\"\n  }\n]",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://server.softech.cloud/online-shop/products/1",
+              "protocol": "https",
+              "host": [
+                "server",
+                "softech",
+                "cloud"
+              ],
+              "path": [
+                "online-shop",
+                "products",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC_02_Create product",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"id\": 6,\r\n  \"name\": \"Laptop Dell XPS\",\r\n  \"price\": 2500,\r\n  \"discount\": 10,\r\n  \"stock\": 50,\r\n  \"description\": \"Laptop cao cấp\",\r\n  \"categoryId\": 1,\r\n  \"supplierId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://server.softech.cloud/online-shop/products",
+              "protocol": "https",
+              "host": [
+                "server",
+                "softech",
+                "cloud"
+              ],
+              "path": [
+                "online-shop",
+                "products"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC_03",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status 200\", () => {\r",
+                  "    pm.response.to.have.status(200);\r",
+                  "});\r",
+                  "\r",
+                  "const res = pm.response.json();\r",
+                  "\r",
+                  "pm.test(\"Correct product\", () => {\r",
+                  "    pm.expect(res.id).to.eql(parseInt(pm.environment.get(\"product_id\")));\r",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJ0dW5nbnRAc29mdGVjaC52biIsInN1YiI6MSwiYXBwbGljYXRpb24iOiJPbmxpbmUgU2hvcCAtIEFQSSIsInJvbGVzIjpbeyJpZCI6MSwibmFtZSI6IkFkbWluaXN0cmF0b3JzIiwiZGVzY3JpcHRpb24iOm51bGx9LHsiaWQiOjIsIm5hbWUiOiJNYW5hZ2VycyIsImRlc2NyaXB0aW9uIjpudWxsfV0sImlhdCI6MTc2NDg1MjQ5NywiZXhwIjoxNzk2NDEwMDk3fQ.wNdkJS-Wbyi6CcNsmonECQLvprD-yAm5AhKDhpsIG-I",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "https://server.softech.cloud/online-shop/products/6",
+              "protocol": "https",
+              "host": [
+                "server",
+                "softech",
+                "cloud"
+              ],
+              "path": [
+                "online-shop",
+                "products",
+                "6"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC_04",
+          "request": {
+            "method": "PATCH",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "TC_05",
+          "request": {
+            "method": "DELETE",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Order",
+      "item": [
+        {
+          "name": "TC_01_GetAllOrders",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "TC_02_createOneOrder",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"createdDate\": \"2025-12-18T07:26:35.687Z\",\r\n  \"shippedDate\": \"2025-12-18T11:33:03.554Z\",\r\n  \"status\": \"WAITING\",\r\n  \"description\": \"string\",\r\n  \"shippingAddress\": \"123 Street, London\",\r\n  \"shippingCity\": \"London\",\r\n  \"paymentType\": \"CASH\",\r\n  \"customerId\": 1,\r\n  \"employeeId\": 1,\r\n  \"orderDetails\": [\r\n    {\r\n      \"orderId\": 1,\r\n      \"productId\": 1,\r\n      \"quantity\": 1\r\n    }\r\n  ]\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC_03_GetOneOrderById",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "TC_04_UpdateOneOrderById",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/online-shop/orders/1020",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "online-shop",
+                "orders",
+                "1020"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{access_token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": ""
+    },
+    {
+      "key": "access_token",
+      "value": ""
+    }
+  ]
+}

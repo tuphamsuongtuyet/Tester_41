@@ -1,0 +1,59 @@
+{
+  "id": "6fdb51bf-d522-4a9d-8924-d9cdce4a13bf",
+  "version": "3.0",
+  "name": "New Project",
+  "url": "http://www.google.com",
+  "urls": [
+    "http://www.google.com"
+  ],
+  "plugins": [],
+  "suites": [
+    {
+      "id": "14af6bf6-c197-4011-ad23-920d5e1d662e",
+      "name": "New Suite",
+      "parallel": false,
+      "persistSession": false,
+      "tests": [
+        "c45fdceb-4241-4e37-98e3-64d308acd39f"
+      ],
+      "timeout": 30000
+    }
+  ],
+  "tests": [
+    {
+      "id": "c45fdceb-4241-4e37-98e3-64d308acd39f",
+      "name": "New Test",
+      "commands": [
+        {
+          "id": "fb40add8-ae24-4685-bdd0-5651fc05da35",
+          "command": "open",
+          "target": "https://os-admin.vercel.app/online-shop/data-management/products",
+          "value": ""
+        },
+        {
+          "command": "select",
+          "target": "id=\"create-form_categoryId_list\"",
+          "value": "id=\"create-form_categoryId_list_80\"",
+          "id": "fdecc8bd-e454-4a96-8885-19d47d6136f6",
+          "fallbackTargets": [
+            [
+              "css=.ant-select-focused .ant-select-selection-search",
+              "css:finder"
+            ],
+            [
+              "xpath=(//form[@id='create-form']/div/div/div[2]/div/div/div/div/span/span)[1]",
+              "xpath:idRelative"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "snapshot": {
+    "dependencies": {},
+    "tests": [],
+    "jest": {
+      "extraGlobals": []
+    }
+  }
+}
